@@ -27,7 +27,7 @@ Perechi: întâi găsesc greșelile individual (5 minute), apoi compară și se 
 
 ## Prompt-ul
 
-Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[01-busola-curriculara|Busola]].
+Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[02-construim/01-busola-curriculara|Busola]].
 
 ```text
 Write a 120-word email from a student in Moldova to a pen friend about last weekend.
@@ -45,4 +45,4 @@ Do not mark the mistakes in the email itself.
 - Restul textului e corect?
 - Regulile din cheie sunt formulate pe înțelesul elevilor?
 
-Apoi treceți activitatea prin [[../03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[fisa-activitatii|fișa activității]].
+Apoi treceți activitatea prin [[03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[02-construim/fisa-activitatii|fișa activității]].

@@ -40,7 +40,7 @@ Nu există „AI” la singular, există feluri diferite de a-l folosi:
 - **AI în unelte de colaborare** (Padlet, Canva): funcții AI în aplicații pe care le folosiți deja, cu limite în planul gratuit.
 - **Voce și imagine**: citire cu voce pentru listening, conversație vocală pentru speaking, imagini pentru descriere și poveste.
 
-Și o distincție care schimbă regulile: **AI al profesorului**, care pregătește resurse, și **AI în mâna elevului**, care cere vârsta minimă, acordul părinților și o sarcină proiectată pentru el. Detalii în [[02-unelte-si-siguranta|Unelte și siguranța datelor]].
+Și o distincție care schimbă regulile: **AI al profesorului**, care pregătește resurse, și **AI în mâna elevului**, care cere vârsta minimă, acordul părinților și o sarcină proiectată pentru el. Detalii în [[01-intelegem/02-unelte-si-siguranta|Unelte și siguranța datelor]].
 
 ## Verifică-te
 

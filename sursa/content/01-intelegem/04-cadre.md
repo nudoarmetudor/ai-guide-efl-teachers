@@ -62,7 +62,7 @@ Cinci dimensiuni, fiecare parcursă în trei etape: **achiziție**, **aprofundar
 |---|---|
 | Mentalitate centrată pe om | Profesorul decide; AI propune |
 | Etica AI | Datele elevilor, vârsta, stereotipurile |
-| Fundamentele și aplicațiile AI | [[01-ce-este-ai|Cum lucrează modelul]] |
+| Fundamentele și aplicațiile AI | [[01-intelegem/01-ce-este-ai|Cum lucrează modelul]] |
 | Pedagogia cu AI | Activitățile și dovada învățării |
 | AI pentru dezvoltarea profesională | Planul de încercare și revenirea la ghid |
 

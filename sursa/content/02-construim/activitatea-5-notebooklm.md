@@ -27,7 +27,7 @@ Creați un notebook pentru unitate și încărcați textele (PDF, Google Docs, l
 
 ## Prompt-ul
 
-Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[01-busola-curriculara|Busola]].
+Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[02-construim/01-busola-curriculara|Busola]].
 
 ```text
 Using only the sources in this notebook,
@@ -45,4 +45,4 @@ Add the source passage for each answer.
 - Rezumatul audio e la nivelul clasei? De obicei e rapid și lung: alegeți un fragment.
 - Cele două întrebări despre localitate cer răspunsuri personale, pe care AI nu le are?
 
-Apoi treceți activitatea prin [[../03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[fisa-activitatii|fișa activității]].
+Apoi treceți activitatea prin [[03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[02-construim/fisa-activitatii|fișa activității]].

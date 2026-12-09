@@ -27,7 +27,7 @@ Elevii aleg varianta sau o primesc de la voi. Lucrează individual, apoi discuț
 
 ## Prompt-ul
 
-Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[01-busola-curriculara|Busola]].
+Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[02-construim/01-busola-curriculara|Busola]].
 
 ```text
 Rewrite the text below in three versions for the same class.
@@ -47,4 +47,4 @@ Label them only A, B and C. Then list what changed in each version.
 - Varianta C nu a adăugat fapte noi, ci doar complexitate?
 - Cele șase cuvinte-cheie apar în toate trei?
 
-Apoi treceți activitatea prin [[../03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[fisa-activitatii|fișa activității]].
+Apoi treceți activitatea prin [[03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[02-construim/fisa-activitatii|fișa activității]].

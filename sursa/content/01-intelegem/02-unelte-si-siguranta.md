@@ -34,7 +34,7 @@ Toate au un plan gratuit. Limitele planurilor gratuite se schimbă des; verifica
 | Textul curriculumului din Busola | Fotografii cu elevi |
 
 > [!warning] Detectoarele de AI
-> Nu sancționați niciodată un elev pe baza unui detector de AI. Detectoarele nu pot dovedi cine a scris un text și îi dezavantajează pe cei care scriu într-o limbă străină (Liang et al., 2023). Mutați dovada învățării în proces: vedeți [[03-dovada-invatarii|Dovada învățării]].
+> Nu sancționați niciodată un elev pe baza unui detector de AI. Detectoarele nu pot dovedi cine a scris un text și îi dezavantajează pe cei care scriu într-o limbă străină (Liang et al., 2023). Mutați dovada învățării în proces: vedeți [[01-intelegem/03-dovada-invatarii|Dovada învățării]].
 
 ## Verifică-te
 

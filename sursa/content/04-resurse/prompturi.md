@@ -3,7 +3,7 @@ title: Toate prompturile
 description: Prompturile din ghid pe o singură pagină, gata de copiat și adaptat.
 ---
 
-Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[../02-construim/01-busola-curriculara|Busola]]. Fiecare prompt are, pe pagina activității, regulile și verificarea lui.
+Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[02-construim/01-busola-curriculara|Busola]]. Fiecare prompt are, pe pagina activității, regulile și verificarea lui.
 
 ## Exemplul de anatomie (clasa a VII-a, unitatea 1.9)
 
@@ -35,7 +35,7 @@ Shorten the text to 120 words and keep all 6 key words.
 
 ## Activitatea 1. Text de lectură adaptat, cu sarcini
 
-Pagina activității: [[../02-construim/activitatea-1-lectura|Text de lectură adaptat, cu sarcini]].
+Pagina activității: [[02-construim/activitatea-1-lectura|Text de lectură adaptat, cu sarcini]].
 
 ```text
 You are an EFL materials writer.
@@ -49,7 +49,7 @@ Add an answer key and list words above the level.
 
 ## Activitatea 2. Același text, trei variante de complexitate
 
-Pagina activității: [[../02-construim/activitatea-2-variante|Același text, trei variante de complexitate]].
+Pagina activității: [[02-construim/activitatea-2-variante|Același text, trei variante de complexitate]].
 
 ```text
 Rewrite the text below in three versions for the same class.
@@ -65,7 +65,7 @@ Label them only A, B and C. Then list what changed in each version.
 
 ## Activitatea 3. Vânătoarea de greșeli
 
-Pagina activității: [[../02-construim/activitatea-3-vanatoarea-de-greseli|Vânătoarea de greșeli]].
+Pagina activității: [[02-construim/activitatea-3-vanatoarea-de-greseli|Vânătoarea de greșeli]].
 
 ```text
 Write a 120-word email from a student in Moldova to a pen friend about last weekend.
@@ -79,7 +79,7 @@ Do not mark the mistakes in the email itself.
 
 ## Activitatea 4. Partener de conversație și apărarea orală
 
-Pagina activității: [[../02-construim/activitatea-4-speaking|Partener de conversație și apărarea orală]].
+Pagina activității: [[02-construim/activitatea-4-speaking|Partener de conversație și apărarea orală]].
 
 ```text
 Create a role-play card for two grade 8 students, level A2+.
@@ -93,7 +93,7 @@ Then write 5 follow-up questions a teacher can ask each student afterwards to ch
 
 ## Activitatea 5. Quiz și rezumat audio din materialele voastre
 
-Pagina activității: [[../02-construim/activitatea-5-notebooklm|Quiz și rezumat audio din materialele voastre]].
+Pagina activității: [[02-construim/activitatea-5-notebooklm|Quiz și rezumat audio din materialele voastre]].
 
 ```text
 Using only the sources in this notebook,
@@ -107,7 +107,7 @@ Add the source passage for each answer.
 
 ## Activitatea 6. Sarcina în două etape și rubrica ei
 
-Pagina activității: [[../02-construim/activitatea-6-evaluare-in-doua-etape|Sarcina în două etape și rubrica ei]].
+Pagina activității: [[02-construim/activitatea-6-evaluare-in-doua-etape|Sarcina în două etape și rubrica ei]].
 
 ```text
 Design a two-stage writing task for grade 9, level B1, on [topic from the unit].
