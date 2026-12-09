@@ -18,9 +18,9 @@ Validarea nu e o notă pentru voi. E prima încercare a activității.
 
 ## Paginile
 
-- [[01-lista-de-verificare|Lista de verificare]]: douăsprezece întrebări, da sau nu.
-- [[02-rubrica|Rubrica de calitate a resursei]]: patru criterii, trei trepte.
-- [[03-incercarea-in-clasa|Încercarea în clasă]]: planul și jurnalul încercării.
+- [[03-validam/01-lista-de-verificare|Lista de verificare]]: douăsprezece întrebări, da sau nu.
+- [[03-validam/02-rubrica|Rubrica de calitate a resursei]]: patru criterii, trei trepte.
+- [[03-validam/03-incercarea-in-clasa|Încercarea în clasă]]: planul și jurnalul încercării.
 
 ## Galeria (10 minute, Padlet)
 

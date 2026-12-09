@@ -15,15 +15,15 @@ description: Cinci pași de la curriculum la activitatea gata de clasă, șase r
 
 ## Paginile
 
-- [[01-busola-curriculara|Pasul 1. Busola Curriculară]]
-- [[02-anatomia-promptului|Pasul 2. Anatomia prompt-ului și lucrul cu răspunsul]]
-- [[activitatea-1-lectura|Activitatea 1. Text de lectură adaptat, cu sarcini]]
-- [[activitatea-2-variante|Activitatea 2. Același text, trei variante de complexitate]]
-- [[activitatea-3-vanatoarea-de-greseli|Activitatea 3. Vânătoarea de greșeli]]
-- [[activitatea-4-speaking|Activitatea 4. Partener de conversație și apărarea orală]]
-- [[activitatea-5-notebooklm|Activitatea 5. Quiz și rezumat audio din materialele voastre]]
-- [[activitatea-6-evaluare-in-doua-etape|Activitatea 6. Sarcina în două etape și rubrica ei]]
-- [[fisa-activitatii|Fișa activității]], de copiat în Google Docs
+- [[02-construim/01-busola-curriculara|Pasul 1. Busola Curriculară]]
+- [[02-construim/02-anatomia-promptului|Pasul 2. Anatomia prompt-ului și lucrul cu răspunsul]]
+- [[02-construim/activitatea-1-lectura|Activitatea 1. Text de lectură adaptat, cu sarcini]]
+- [[02-construim/activitatea-2-variante|Activitatea 2. Același text, trei variante de complexitate]]
+- [[02-construim/activitatea-3-vanatoarea-de-greseli|Activitatea 3. Vânătoarea de greșeli]]
+- [[02-construim/activitatea-4-speaking|Activitatea 4. Partener de conversație și apărarea orală]]
+- [[02-construim/activitatea-5-notebooklm|Activitatea 5. Quiz și rezumat audio din materialele voastre]]
+- [[02-construim/activitatea-6-evaluare-in-doua-etape|Activitatea 6. Sarcina în două etape și rubrica ei]]
+- [[02-construim/fisa-activitatii|Fișa activității]], de copiat în Google Docs
 
 ## Cum lucrați (45 de minute, în perechi)
 

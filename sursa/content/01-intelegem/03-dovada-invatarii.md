@@ -27,7 +27,7 @@ Acum, eseul poate exista fără nicio învățare în spate, în 30 de secunde. 
 | 47,9% dintre elevii de 15 ani din Moldova folosesc AI săptămânal „ca să învețe” | OCDE, PISA 2025 | sondaj |
 
 > [!note] O limită importantă
-> Niciun studiu de mai sus nu vine din Europa de Est. Rezultatele sunt transferate din Turcia, China, Nigeria, Germania, Marea Britanie și SUA. De aceea, planul de încercare din [[../03-validam/03-incercarea-in-clasa|partea a treia]] vă cere să strângeți propriile dovezi.
+> Niciun studiu de mai sus nu vine din Europa de Est. Rezultatele sunt transferate din Turcia, China, Nigeria, Germania, Marea Britanie și SUA. De aceea, planul de încercare din [[03-validam/03-incercarea-in-clasa|partea a treia]] vă cere să strângeți propriile dovezi.
 
 ## Concluzia: designul decide
 
@@ -39,4 +39,4 @@ AI care **completează** gândirea elevului (elevul scrie întâi, AI pune într
 
 ## Reflecție
 
-Gândiți-vă la ultima temă pentru acasă dată la engleză. Ce ar fi făcut un elev cu ChatGPT în 30 de secunde? Ce ar fi rămas neînvățat? Notați răspunsul: îl folosim la [[05-activitati-rezistente-la-ai|activitățile rezistente la AI]].
+Gândiți-vă la ultima temă pentru acasă dată la engleză. Ce ar fi făcut un elev cu ChatGPT în 30 de secunde? Ce ar fi rămas neînvățat? Notați răspunsul: îl folosim la [[01-intelegem/05-activitati-rezistente-la-ai|activitățile rezistente la AI]].

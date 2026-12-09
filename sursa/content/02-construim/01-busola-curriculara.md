@@ -60,4 +60,4 @@ Produse sugerate de curriculum: texte scurte, dialoguri, mesaje simple sau on-li
 
 Pagina clasei în Busola: [curriculum.lappsus.com/c/2019/limba-straina/vii.html](https://curriculum.lappsus.com/c/2019/limba-straina/vii.html).
 
-**Mai departe:** [[02-anatomia-promptului|Pasul 2. Anatomia prompt-ului]].
+**Mai departe:** [[02-construim/02-anatomia-promptului|Pasul 2. Anatomia prompt-ului]].

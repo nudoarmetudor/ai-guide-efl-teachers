@@ -27,7 +27,7 @@ Lectură individuală, apoi perechile își compară răspunsurile la întrebăr
 
 ## Prompt-ul
 
-Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[01-busola-curriculara|Busola]].
+Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[02-construim/01-busola-curriculara|Busola]].
 
 ```text
 You are an EFL materials writer.
@@ -45,4 +45,4 @@ Add an answer key and list words above the level.
 - Răspunsurile din cheie sunt corecte? AI greșește uneori propria cheie.
 - Întrebările de inferență chiar cer deducție, sau răspunsul e scris în text?
 
-Apoi treceți activitatea prin [[../03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[fisa-activitatii|fișa activității]].
+Apoi treceți activitatea prin [[03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[02-construim/fisa-activitatii|fișa activității]].

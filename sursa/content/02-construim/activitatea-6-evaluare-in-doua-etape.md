@@ -27,7 +27,7 @@ Etapa 1 în clasă, 15 minute: ciorna de 100 de cuvinte, fără AI. Etapa 2 acas
 
 ## Prompt-ul
 
-Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[01-busola-curriculara|Busola]].
+Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[02-construim/01-busola-curriculara|Busola]].
 
 ```text
 Design a two-stage writing task for grade 9, level B1, on [topic from the unit].
@@ -45,4 +45,4 @@ Include a 3-question reflection: what changed, why, what the AI got wrong.
 - Criteriile rubricii se pot observa în ce predă elevul?
 - Întrebarea „ce a greșit AI-ul” cere un exemplu concret?
 
-Apoi treceți activitatea prin [[../03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[fisa-activitatii|fișa activității]].
+Apoi treceți activitatea prin [[03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[02-construim/fisa-activitatii|fișa activității]].

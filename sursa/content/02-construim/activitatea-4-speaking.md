@@ -27,7 +27,7 @@ Perechile joacă scenariul de două ori, cu rolurile inversate. Profesorul trece
 
 ## Prompt-ul
 
-Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[01-busola-curriculara|Busola]].
+Înlocuiți ce e între paranteze drepte cu datele clasei voastre, din [[02-construim/01-busola-curriculara|Busola]].
 
 ```text
 Create a role-play card for two grade 8 students, level A2+.
@@ -45,4 +45,4 @@ Then write 5 follow-up questions a teacher can ask each student afterwards to ch
 - Informațiile despre localitate sunt corecte? Corectați-le voi.
 - Întrebările de continuare nu au răspunsul pe cartonaș?
 
-Apoi treceți activitatea prin [[../03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[fisa-activitatii|fișa activității]].
+Apoi treceți activitatea prin [[03-validam/01-lista-de-verificare|lista de verificare]] și notați-o în [[02-construim/fisa-activitatii|fișa activității]].

@@ -38,7 +38,7 @@ Sarcinile autentice au un **scop real**, un **public real** și un **proces vizi
 | Ghid pentru un public real | Broșură despre localitate pentru partenerii eTwinning | Contextul, publicul, verificarea | 3 |
 | Apărarea orală | Trei minute de conversație cu profesorul despre textul propriu | Înțelegerea textului „său” | 1 |
 
-Rețetele complete, cu prompturi, sunt în [[../02-construim/index|Partea 2. Construim]].
+Rețetele complete, cu prompturi, sunt în [[02-construim/index|Partea 2. Construim]].
 
 ## Reflecție (4 minute, Padlet)
 

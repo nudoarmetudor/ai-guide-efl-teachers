@@ -56,4 +56,4 @@ Shorten the text to 120 words and keep all 6 key words.
 > [!tip] Păstrați prompt-ul
 > Copiați în fișa activității și prompt-ul folosit, nu doar textul obținut. Peste o lună, prompt-ul e mai valoros decât textul.
 
-**Mai departe:** alegeți o activitate, începând cu [[activitatea-1-lectura|Activitatea 1]].
+**Mai departe:** alegeți o activitate, începând cu [[02-construim/activitatea-1-lectura|Activitatea 1]].
